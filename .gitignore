@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+bin/
+obj/
+bin/
+obj/
+bin/
+obj/
+THOTH_VM/THOTH_VM
+*.o
